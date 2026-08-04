@@ -1,0 +1,92 @@
+/* Page */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+}
+
+/* Container */
+.container {
+  width: 95%;
+  margin: 30px auto;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* Table Wrapper */
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+/* Table */
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1600px;
+}
+
+/* Header */
+.employee-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.employee-table th {
+  padding: 14px;
+  text-align: left;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+}
+
+/* Body */
+.employee-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+/* Zebra Rows */
+.employee-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+/* Hover */
+.employee-table tbody tr:hover {
+  background: #dbeafe;
+  transition: 0.3s;
+}
+
+/* Rounded Corners */
+.employee-table th:first-child {
+  border-top-left-radius: 10px;
+}
+
+.employee-table th:last-child {
+  border-top-right-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .title {
+    font-size: 24px;
+  }
+
+  .employee-table {
+    font-size: 14px;
+  }
+
+  .employee-table th,
+  .employee-table td {
+    padding: 10px;
+  }
+}
