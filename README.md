@@ -1,16 +1,26 @@
-# React + Vite
+# IT Asset Inventory Dashboard (AOI Training)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React front end I built during my training at the Arab Organization for Industrialization (AOI). The main page pulls the organization's PC inventory from an internal REST API and shows it as a table: user, department, IP and MAC address, hostname, domain, switch port, Windows version and hardware specs. An asset inventory like this is the starting point for IT and security teams when tracing which device an IP or alert belongs to.
 
-Currently, two official plugins are available:
+The project also covers React basics: routing with a shared layout, data fetching with hooks, and error handling for API calls.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Pages
 
-## React Compiler
+| Route | Content |
+| --- | --- |
+| `/` and `/home` | PC inventory table from the internal API (accepts objects or array rows and normalises them) |
+| `/product` | Product grid from the public DummyJSON API |
+| `/about`, `/customers` | Placeholder pages |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the Oxlint configuration
+React 19, React Router 7, Vite, Oxlint.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
+The inventory API address is set in `src/component/home.jsx` and only works inside the organization's network. The products page works anywhere.
